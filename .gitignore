@@ -1,0 +1,19 @@
+# secrets
+.env
+.env.*
+!.env.example
+*.pem
+
+# node / next
+node_modules/
+.next/
+out/
+
+# foundry
+contracts/out/
+contracts/cache/
+contracts/broadcast/
+
+# os / editor
+.DS_Store
+.vscode/
