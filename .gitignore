@@ -17,3 +17,4 @@ contracts/broadcast/
 # os / editor
 .DS_Store
 .vscode/
+contracts/lib/
