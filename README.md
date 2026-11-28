@@ -4,7 +4,7 @@
 
 ---
 
-## 🚀 Demo
+##  Demo
 
 - **Live app**: TBD
 - **Contract address (Fuji)**: TBD
@@ -13,7 +13,7 @@
 
 ---
 
-## 📌 Problem
+##  Problem
 
 In traditional informal rotating savings and credit associations (popularly known as "kameti" or "committee" / "BC" in Pakistan):
 - **Organizer Risk**: Organizers hold the entire pool of funds and can disappear or misappropriate the money.
@@ -22,7 +22,7 @@ In traditional informal rotating savings and credit associations (popularly know
 
 ---
 
-## 💡 Solution
+##  Solution
 
 **Committee-Chain** replaces informal social trust with verifiable blockchain mechanics:
 - **No Custodian / Admin**: A smart contract holds and disburses the pool autonomously. No central organizer can touch member funds.
@@ -31,7 +31,7 @@ In traditional informal rotating savings and credit associations (popularly know
 
 ---
 
-## 🌐 Network Information
+##  Network Information
 
 - **Network**: Avalanche Fuji Testnet
 - **Chain ID**: `43113`
@@ -39,7 +39,7 @@ In traditional informal rotating savings and credit associations (popularly know
 
 ---
 
-## 📁 Folder Structure
+## Folder Structure
 
 ```text
 committee-chain/
@@ -56,7 +56,7 @@ committee-chain/
 
 ---
 
-## 🚀 Setup
+##  Setup
 
 ### 1. Smart Contracts (Foundry)
 
@@ -80,7 +80,7 @@ npm run dev
 
 ---
 
-## ⚠️ Limitations
+##  Limitations
 
 - **Testnet Only**: Designed and tested strictly for Avalanche Fuji testnet (Chain ID 43113); not suitable for mainnet production funds.
 - **Payout order**: currently the order members joined. A shuffled order using demo-grade randomness (block.prevrandao, which validators can influence) may be added; production should use Chainlink VRF.
