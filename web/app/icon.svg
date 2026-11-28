@@ -1,0 +1,21 @@
+<svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="tealGrad" x1="4" y1="4" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stopColor="#146A67" />
+      <stop offset="100%" stopColor="#0B4846" />
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="16" y1="8" x2="28" y2="24" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stopColor="#F5A623" />
+      <stop offset="100%" stopColor="#D98E04" />
+    </linearGradient>
+  </defs>
+  <rect width="36" height="36" rx="9" fill="url(#tealGrad)" />
+  <circle cx="18" cy="18" r="10.5" stroke="#FFFFFF" strokeWidth="1.25" strokeDasharray="2 3" opacity="0.3" />
+  <path d="M13.5 11.5C14.8 10.2 16.3 9.5 18 9.5C21.8 9.5 24.8 12.2 25.5 15.8" stroke="#FAF7F2" strokeWidth="2.4" strokeLinecap="round" />
+  <path d="M25.5 19.8C24.5 23.2 21.5 25.8 18 25.8C14.2 25.8 11.2 23 10.5 19.4" stroke="#FAF7F2" strokeWidth="2.4" strokeLinecap="round" />
+  <path d="M10.8 15.5C11.5 13.8 12.6 12.4 14 11.4" stroke="url(#goldGrad)" strokeWidth="2.6" strokeLinecap="round" />
+  <circle cx="11" cy="18" r="2.8" fill="#FAF7F2" stroke="#0B4846" strokeWidth="1" />
+  <circle cx="25" cy="18" r="2.8" fill="#FAF7F2" stroke="#0B4846" strokeWidth="1" />
+  <circle cx="18" cy="9.5" r="3.2" fill="url(#goldGrad)" stroke="#FAF7F2" strokeWidth="1.2" />
+  <circle cx="18" cy="18" r="1.6" fill="#FAF7F2" opacity="0.9" />
+</svg>

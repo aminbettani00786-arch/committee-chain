@@ -1,26 +1,135 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #FAF7F2;
+  --foreground: #1C1B19;
+  --teal: #0F5C5A;
+  --teal-hover: #0C4947;
+  --teal-tint: #F1F6F5;
+  --amber: #D98E04;
+  --amber-soft: #FEF6E7;
+  --border: #E5DFD5;
+  --card: #FFFFFF;
+  --muted: #6B6862;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+    transform: none !important;
   }
 }
 
 body {
-  background: var(--background);
+  background-color: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: "Inter", "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
 }
+
+h1, h2, h3, h4, .font-heading {
+  font-family: "Fraunces", "DM Serif Display", Georgia, "Times New Roman", serif;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+}
+
+/* Custom interactive classes */
+.btn-lift {
+  transition: transform 150ms ease, background-color 150ms ease, border-color 150ms ease, opacity 150ms ease;
+}
+
+@media (hover: hover) {
+  .btn-lift:not(:disabled):hover {
+    transform: translateY(-1px);
+  }
+  .card-hover:hover {
+    border-color: #0F5C5A !important;
+    background-color: #F1F6F5 !important;
+  }
+  .row-hover:hover {
+    background-color: #F4EFEA;
+  }
+}
+
+button:disabled {
+  cursor: not-allowed !important;
+  opacity: 0.55 !important;
+  transform: none !important;
+}
+
+/* Accessible focus ring */
+input:focus-visible,
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid #0F5C5A;
+  outline-offset: 2px;
+}
+
+/* Custom utility colors */
+.bg-cream {
+  background-color: #FAF7F2;
+}
+
+.bg-warm-card {
+  background-color: #FFFFFF;
+}
+
+.bg-warm-subtle {
+  background-color: #F4EFEA;
+}
+
+.border-warm {
+  border-color: #E5DFD5;
+}
+
+.border-warm-dark {
+  border-color: #D3CBC0;
+}
+
+.text-ink {
+  color: #1C1B19;
+}
+
+.text-muted-ink {
+  color: #6B6862;
+}
+
+.text-teal {
+  color: #0F5C5A;
+}
+
+.bg-teal {
+  background-color: #0F5C5A;
+}
+
+.bg-teal:hover {
+  background-color: #0C4947;
+}
+
+.text-amber-accent {
+  color: #D98E04;
+}
+
+.bg-amber-accent {
+  background-color: #D98E04;
+}
+
+/* Hide Next.js dev overlay badge and indicators */
+nextjs-portal,
+[data-nextjs-toast],
+[data-nextjs-dialog-overlay],
+[data-nextjs-dev-overlay],
+div[data-nextjs-toast-wrapper] {
+  display: none !important;
+}
+
